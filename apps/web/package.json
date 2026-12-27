@@ -17,7 +17,7 @@
     "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
     "@primeuix/themes": "^1.0.0",
-    "@tanstack/vue-query": "^5.108.7",
+    "@tanstack/vue-query": "^5.108.9",
     "pinia": "^3.0.0",
     "primeicons": "^7.0.0",
     "primevue": "^4.2.5",
